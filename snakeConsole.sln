@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "snakeConsole", "snakeConsole\snakeConsole.csproj", "{61C24AEA-7D99-4C6C-B9D7-087CE3D6351F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{61C24AEA-7D99-4C6C-B9D7-087CE3D6351F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{61C24AEA-7D99-4C6C-B9D7-087CE3D6351F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{61C24AEA-7D99-4C6C-B9D7-087CE3D6351F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{61C24AEA-7D99-4C6C-B9D7-087CE3D6351F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D6757351-07A9-4CC7-B661-1AA70D43113E}
+	EndGlobalSection
+EndGlobal
